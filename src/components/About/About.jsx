@@ -61,9 +61,11 @@ function About() {
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8, ease }}
           >
-            <div className="about__image-placeholder">
-              {/* Image placeholder - can be replaced with actual image */}
-            </div>
+            <img 
+              src="/about-image.jpg" 
+              alt="Modern office workspace at PRAIMERO" 
+              className="about__image-img"
+            />
           </motion.div>
         </div>
       </div>

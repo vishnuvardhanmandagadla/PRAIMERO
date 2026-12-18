@@ -29,31 +29,35 @@ const whyFeatures = [
   // Left column - 2 cards
   {
     icon: FaBrain,
-    title: 'AI-First',
-    text: 'Built around automation and intelligence',
+    title: 'AI-First Approach',
+    text: 'We embed artificial intelligence at the core of every solution. Our AI-first methodology ensures your enterprise leverages machine learning, automation, and intelligent analytics to drive decision-making and operational efficiency.',
+    description: 'Transform your business with intelligent automation',
     size: 'large',
     gridArea: '1 / 1 / 3 / 2' // Top-left, spans 2 rows (big)
   },
   {
     icon: FaBolt,
     title: 'Fast Delivery',
-    text: '60-day MVP timeline',
+    text: 'Get your MVP in 60 days. Our agile methodology and proven frameworks accelerate time-to-market without compromising quality or scalability.',
+    description: 'Rapid deployment with enterprise-grade quality',
     size: 'normal',
     gridArea: '3 / 1 / 4 / 2' // Bottom-left
   },
   // Middle column - 1 big card
   {
     icon: FaUsers,
-    title: 'Experts',
-    text: 'Certified engineers and specialists',
+    title: 'Certified Experts',
+    text: 'Our team consists of certified engineers and AI specialists with deep expertise in Oracle ERP, Salesforce, and ServiceNow. We combine platform mastery with advanced analytics to deliver solutions that are scalable, secure, and future-ready.',
+    description: 'Trusted by 50+ enterprise clients worldwide',
     size: 'large',
     gridArea: '1 / 2 / 4 / 3' // Middle, spans all 3 rows (big)
   },
   // Right column - 3 cards
   {
     icon: FaChartLine,
-    title: 'Scalable',
-    text: 'Cloud-native architecture',
+    title: 'Scalable Solutions',
+    text: 'Built on cloud-native architecture that grows with your business. Our solutions handle enterprise-scale operations while maintaining performance and reliability.',
+    description: 'Designed to scale from startup to enterprise',
     size: 'normal',
     gridArea: '1 / 3 / 2 / 4' // Top-right
   },
@@ -66,8 +70,9 @@ const whyFeatures = [
   },
   {
     icon: FaRocket,
-    title: 'Innovation',
-    text: 'Cutting-edge technology solutions',
+    title: 'Continuous Innovation',
+    text: 'We stay ahead of the curve with cutting-edge technology solutions. Our commitment to innovation ensures your systems remain competitive and future-proof in an ever-evolving digital landscape.',
+    description: 'Future-ready technology for tomorrow\'s challenges',
     size: 'wide', // Long at bottom
     gridArea: '3 / 3 / 4 / 4' // Bottom-right
   },
@@ -134,6 +139,9 @@ function WhyChooseUs() {
                     </div>
                     <h4 className="why-choose-us__card-title">{feature.title}</h4>
                     <p className="why-choose-us__card-text">{feature.text}</p>
+                    {feature.description && (
+                      <p className="why-choose-us__card-description">{feature.description}</p>
+                    )}
                   </>
                 )}
               </motion.div>

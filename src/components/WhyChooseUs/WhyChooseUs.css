@@ -250,10 +250,31 @@
   text-align: left;
   flex: 1;
   transition: color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  margin-bottom: var(--space-3);
 }
 
 .why-choose-us__card:hover .why-choose-us__card-text {
   color: rgba(26, 26, 46, 0.85);
+}
+
+.why-choose-us__card-description {
+  font-family: var(--font-body);
+  font-size: clamp(0.75rem, 1.2vw, 0.8125rem);
+  font-weight: 500;
+  line-height: var(--leading-normal);
+  color: rgba(126, 87, 194, 0.8);
+  position: relative;
+  z-index: 2;
+  text-align: left;
+  margin-top: auto;
+  padding-top: var(--space-3);
+  border-top: 1px solid rgba(126, 87, 194, 0.1);
+  transition: color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.why-choose-us__card:hover .why-choose-us__card-description {
+  color: rgba(126, 87, 194, 1);
+  border-top-color: rgba(126, 87, 194, 0.2);
 }
 
 @media (max-width: 1024px) {
